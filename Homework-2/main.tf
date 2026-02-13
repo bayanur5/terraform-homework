@@ -38,7 +38,7 @@ resource "aws_iam_user" "sana" {
   ]
 }
 
-resource "aws_iam_user" "miyeon7" {
+resource "aws_iam_user" "miyeon" {
  name = "miyeon"
 }
 
@@ -46,6 +46,3 @@ resource "aws_iam_user" "miyeon7" {
 resource "aws_iam_user" "mina" {
  name = "mina"
 }
-
-#terraform import aws_iam_user.miyeon miyeon
-#terraform import aws_iam_user.mina mina
